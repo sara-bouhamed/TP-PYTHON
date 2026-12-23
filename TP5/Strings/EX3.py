@@ -1,4 +1,5 @@
-P="Écrire un programme qui demande à l'utilisateur de saisir une phrase relative au domaine biomédical"
+P="Écrire un programme qui demande à l'utilisateur " \
+"de saisir une phrase relative au domaine biomédical"
 P=P.upper()
 print("1/ la phrase en majuscule est:",P)
 P=P.lower()

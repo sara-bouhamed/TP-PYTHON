@@ -16,5 +16,3 @@ for i in P:
      print('"' ,i, '"' , ':' ,P[i],end= "\n")
 
 
-
-

@@ -22,6 +22,8 @@ if M1==M2:
     print("5/ les moyennes sont egaux")
 else:
     if M1<M2:
-       print("5/ la moyenne de l'appareil 2 est plus elevee a celle de l'appareil 1")
+       print("5/ la moyenne de l'appareil 2 est plus elevee" \
+       " a celle de l'appareil 1")
     else:
-         print("5/ la moyenne de l'appareil 1 est plus elevee a celle de l'appareil 2")
+         print("5/ la moyenne de l'appareil 1 est plus elevee" \
+         " a celle de l'appareil 2")

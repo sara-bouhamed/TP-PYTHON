@@ -5,7 +5,8 @@ for e in I :
   if e != " ":
     E=E+e
 I=E
-print("2/ la chaîne apres la suppression des espaces au debut et a la fin est:",I)
+print("2/ la chaîne apres la suppression des espaces au debut" \
+" et a la fin est:",I)
 I=I.upper()
 print("3/ la chaîne en majuscule est:",I)
 C=""

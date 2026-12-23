@@ -1,4 +1,4 @@
-E = ["ECG", "IRM", "Scanner", "Échographe", "Moniteur multiparamétrique"]
+E = ["ECG", "IRM", "Scanner", "Échographe","Moniteur multiparamétrique"]
 print("1/ tous les équipements sont:",E)
 E.append("Défibrillateur")
 print("2/ la nouvelle liste d équipement est:",E)

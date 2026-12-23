@@ -1,4 +1,6 @@
-P= {"P001": {"nom": "Ahmed", "age": 25,"temperature": 37.1},"P002": {"nom": "Sara","age": 30,"temperature": 36.8},"P003": {"nom": "Youssef","age": 40,"temperature": 37.5}} 
+P= {"P001": {"nom": "Ahmed", "age": 25,"temperature": 37.1},
+    "P002": {"nom": "Sara","age": 30,"temperature": 36.8},
+    "P003": {"nom": "Youssef","age": 40,"temperature": 37.5}} 
 for i in P:
      print('1/ "' ,i, '"' , ':' ,P[i],end= "\n")
 print(P["P002"]["nom"])
