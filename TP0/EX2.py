@@ -1,0 +1,6 @@
+A = int(input("Donner le nombre de A : "))
+T = int(input("Donner le nombre de T : "))
+G = int(input("Donner le nombre de G : "))
+C = int(input("Donner le nombre de C : "))
+M = (A * 313) + (T * 304) + (G * 329) + (C * 289)
+print("La masse molaire totale est :", M, "g/mol")
